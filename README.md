@@ -13,6 +13,7 @@ Scrap Mechanic mods — **made by GetGavd**.
 | --- | --- | --- |
 | **[ColourForge](Docs/ColourForge.md)** | Original game paint gun, full colour wheel, RGB/HEX controls, drag painting, erase and eyedropper | **[Complete installer ZIP](https://github.com/Gavthestig/GetGavD/releases/download/colourforge-v1.2/ColourForge-1.2-Share.zip)** · [Release notes](https://github.com/Gavthestig/GetGavD/releases/tag/colourforge-v1.2) |
 | **[Paintball & Grenades](Docs/Paintball.md)** | Coloured paintballs, temporary splats, paint grenades and coloured smoke | **[Testing ZIP](https://github.com/Gavthestig/GetGavD/releases/download/paintball-v0.8-test/ColourForge-Paintball-and-Grenades-test.zip)** · [Release notes](https://github.com/Gavthestig/GetGavD/releases/tag/paintball-v0.8-test) |
+| [Switch Blocks](Docs/SwitchBlocks.md) | 48 paintable switches that blend into building blocks | [Download ZIP](https://github.com/Gavthestig/GetGavD/releases/download/switch-blocks-v2/Switch-Blocks-v2.zip) · [Release notes](https://github.com/Gavthestig/GetGavD/releases/tag/switch-blocks-v2) |
 
 ## ColourForge
 
